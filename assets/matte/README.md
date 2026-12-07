@@ -21,7 +21,7 @@ python matte.py <口播.mp4> <输出.webm> [--start 秒] [--dur 秒] [--ratio 0.
 `PersonStage`（原片）→ `BgDim`（压暗房间）→ 身后的元素 → `PersonCutout`（人）→ 身前的元素 → 字幕
 
 ## 坑
-- 本机 torchvision 0.26 和 torch 2.7.1 不匹配，一导入就崩。`tv_shim.py` 重写了 RVM 需要的那部分 MobileNetV3（参数名和官方一致，严格加载通过），所以不用重装 torchvision。
+- torchvision 和 torch 版本不匹配时，一导入就崩。`tv_shim.py` 重写了 RVM 需要的那部分 MobileNetV3（参数名和官方一致，严格加载通过），所以不用重装 torchvision。
 - onnxruntime 也是坏的，所以不用 ONNX 版本。
 - 用 ffmpeg 检查透明通道时，`-c:v libvpx-vp9` 要写在 `-i` 前面，否则读不到 alpha。
 

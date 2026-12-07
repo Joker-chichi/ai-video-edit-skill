@@ -1,4 +1,4 @@
-"""torchvision 替身：本机 torchvision 0.26 和 torch 2.7.1 不匹配，一导入就崩。
+"""torchvision 替身：torchvision 和 torch 版本不匹配时，一导入就崩。
 RVM 只用到 torchvision 的 MobileNetV3 / InvertedResidualConfig / normalize，这里按 torchvision 的结构重写一份，
 参数名和官方完全一致，所以 RVM 的权重能原样加载。resnet 只给个空壳让 import 通过（我们不用 resnet50 版本）。
 """

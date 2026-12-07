@@ -21,7 +21,7 @@ RVM_DIR = os.environ.get("RVM_DIR", "models/rvm")
 
 def load_model():
     sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-    import tv_shim  # noqa: E402  本机 torchvision 坏了，用替身
+    import tv_shim  # noqa: E402  torchvision 和 torch 版本不匹配时用替身
 
     tv_shim.install()
     sys.path.insert(0, os.path.join(RVM_DIR, "repo"))
