@@ -1,0 +1,16 @@
+{
+  "name": "ai-video-edit-render",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@fontsource/inter": "^5",
+    "@fontsource/jetbrains-mono": "^5",
+    "@fontsource/noto-sans-sc": "^5",
+    "@remotion/cli": "4.0.462",
+    "@remotion/renderer": "4.0.462",
+    "@remotion/bundler": "4.0.462",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "remotion": "4.0.462"
+  }
+}

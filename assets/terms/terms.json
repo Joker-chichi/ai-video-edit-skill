@@ -1,0 +1,37 @@
+{
+  "_说明": "AI 专有名词词典。思路来自 chengfeng-videocut-skills（Apache-2.0）：只改字、不改时间；词典里没有就不猜，报出来补进词典。auto=放心自动改（整词匹配，大小写不敏感）；confirm=容易误伤，只报告不自动改；hint=写进 whisper 的提示词，让转写更偏向正确写法。",
+  "hint": ["Claude", "Gemini", "Codex", "ChatGPT", "OpenAI", "Anthropic", "GitHub", "Opus", "Sonnet", "Haiku", "Fable", "Cursor", "Copilot", "DeepSeek", "Kimi", "Qwen", "Sora", "Midjourney", "Grok", "Remotion", "Antigravity", "反重力", "MCP", "Agent", "Skill", "Prompt", "Token"],
+  "auto": [
+    {"to": "Claude", "from": ["claude", "Clode", "Claud", "克劳德", "克劳德·"]},
+    {"to": "Codex", "from": ["codex", "Codec", "CodeX", "Code X"]},
+    {"to": "ChatGPT", "from": ["chatgpt", "Chat GPT", "chat gpt", "ChatGBT", "恰特GPT"]},
+    {"to": "OpenAI", "from": ["openai", "Open AI", "open ai", "OpenAl"]},
+    {"to": "Anthropic", "from": ["anthropic", "Anthropics", "安索匹克"]},
+    {"to": "GitHub", "from": ["github", "get Hub", "Git Hub", "git hub", "Github"]},
+    {"to": "Opus", "from": ["Obis", "Opis", "欧帕斯"]},
+    {"to": "Fable", "from": ["Fibra", "Fabel"]},
+    {"to": "Gemini", "from": ["gemini", "Gemeni", "Jemini", "杰米尼"]},
+    {"to": "DeepSeek", "from": ["deepseek", "Deep Seek", "deep seek"]},
+    {"to": "Midjourney", "from": ["midjourney", "Mid Journey", "Mid journey"]},
+    {"to": "Copilot", "from": ["copilot", "Co-pilot", "Co pilot"]},
+    {"to": "Hugging Face", "from": ["hugging face", "HuggingFace", "huggingface"]},
+    {"to": "Remotion", "from": ["remotion", "Re-motion", "Remotions"]},
+    {"to": "反重力", "from": ["反周力", "反众力", "反重立"]},
+    {"to": "Grok", "from": ["grok"]},
+    {"to": "Kimi", "from": ["kimi"]},
+    {"to": "MCP", "from": ["mcp"]},
+    {"to": "API", "from": ["api"]},
+    {"to": "CLI", "from": ["cli"]},
+    {"to": "LLM", "from": ["llm"]},
+    {"to": "RAG", "from": ["rag"]}
+  ],
+  "confirm": [
+    {"to": "Claude", "from": ["Cloud", "Clouds"], "unless": ["Google Cloud", "iCloud", "Cloudflare", "Cloud Run", "云"], "why": "也可能真的说的是云服务"},
+    {"to": "Gemini", "from": ["Germany", "双子星", "双子座"], "why": "也可能真说的是德国"},
+    {"to": "Grok", "from": ["Groq", "Grock"], "why": "Groq 是另一家公司"},
+    {"to": "Kimi", "from": ["Kimmy"], "why": "人名也叫 Kimi"},
+    {"to": "Cursor", "from": ["cursor"], "why": "也可能就是指光标"},
+    {"to": "Sora", "from": ["Sorah"], "why": "日语名字也叫 Sora"},
+    {"to": "Agent", "from": ["agent"], "why": "英文普通词，按语境决定要不要大写"}
+  ]
+}
